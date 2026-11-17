@@ -57,3 +57,5 @@ The map starts with eight fictional domain groups and 65 example people. Graysca
 ## draft v1
 
 Snapshot dated 2026-11-16. Includes split domain/secondary/outside-research onboarding, Home PlanC, colored crowd-map dots and participant details, event creation, demo tickets, calendar export and the optional CHI recommendation approval request. The recommendation request is a local prototype state, not a submission to CHI.
+
+Update 2026-11-17: Free community events explicitly require registration. Their details and listing labels say Registration required; registration proceeds through a free ticket and confirmation without payment. Paper sessions retain their Calendar-only flow.
