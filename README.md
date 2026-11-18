@@ -60,10 +60,3 @@ Screen capture, file permissions, voice input, AI replies, payments, subscriptio
 `dist` contains the runnable prototype. `docs` mirrors it for GitHub Pages. Pages publishes automatically from the `main` branch’s `/docs` folder. When editing, keep both directories synchronized and commit/push the changes to update the live site.
 
 The original **v2.0** snapshot is the upstream baseline; see [CHANGELOG.md](CHANGELOG.md). The original author’s deployments are separate from this repository.
-
-
-## CHI Together — draft v1
-
-[Open the draft v1 source and run instructions](draft-v1/README.md) · Snapshot: 2026-11-16
-
-Mobile web prototype with onboarding, Home PlanC, interactive crowd map, event creation, demo tickets and calendar export. Run `npm run dev` from `draft-v1/`. Recommendation requests, checkout and participant positions are illustrative prototype states.
