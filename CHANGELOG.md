@@ -95,3 +95,6 @@ Initial desktop knowledge-capture prototype and GitHub Pages publication.
 
 ## 5.14
 - Removed My Map from the sidebar. The PAY-156 card on Tickets opens the Overview + Cross-reference page; back returns to Tickets.
+
+## 5.15
+- Case page: code panel is light and on the left; hovering any line explains it. Added NAMING, STRUCTURE and DATA rows and annotations.
