@@ -77,3 +77,7 @@ Initial desktop knowledge-capture prototype and GitHub Pages publication.
 - Run test job and Apply suggested fix moved into the title bar; test output slides in only after a run.
 - Agent pet and nav bar float inside the window on the right.
 - Source is now a full PAYB210 (about 40 lines); the editor opens scrolled to the line the agent is watching.
+
+## Version 5.10
+- When the test job passes and the business rule is confirmed, the ticket moves to Complete and a report opens: Summary, Why (the expert's answer), Captured timeline, Add a note, then Confirm / Edit / Open Ticket / Share with Team / Delete.
+- The agent now sits bottom-right by default and can be dragged by the pet, the progress card or the pill; its position is kept between screens.
