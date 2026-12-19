@@ -895,3 +895,10 @@ input[type=checkbox], input[type=radio] { accent-color: var(--yc-ink) }
 @media (prefers-reduced-motion: reduce) {
   .ob-hero *, .ob-enter, .ob-enter *, .skip-panel { animation: none !important; opacity: 1 !important; transform: none !important; stroke-dashoffset: 0 !important }
 }
+/* Done screen: just the message */
+.ob-complete { width: 420px !important }
+.ob-complete .ob-content { padding: 34px 22px 30px; display: flex; justify-content: center }
+.ob-complete .ob-done { flex-direction: column; gap: 14px; margin: 0; text-align: center }
+.ob-complete .ob-done h1 { text-align: center !important; font-size: 19px !important }
+.ob-complete .ob-done .complete-icon { width: 44px !important; height: 44px !important }
+.ob-complete .ob-done .complete-icon .icon { width: 22px; height: 22px; stroke-width: 2 }
