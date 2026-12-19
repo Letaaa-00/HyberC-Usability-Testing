@@ -1,4 +1,4 @@
-# HyperC Usability Testing — Version 4
+# HyperC Usability Testing — Version 5
 
 [Open the prototype](https://letaaa-00.github.io/HyberC-Usability-Testing/) · [Project source](https://github.com/Letaaa-00/HyberC-Usability-Testing)
 
@@ -15,6 +15,10 @@ python3 -m http.server 4173 --directory dist
 Open http://localhost:4173 and select **Enter Demo**. No build or dependencies are required.
 
 Check that port 4173 is unused before starting the server. If another project is listening there, use a different unused port. This server is temporary, with no background service or automatic restart.
+
+## Version 5 — final visual style
+
+All visual changes live in `theme-yc.css`, loaded after the other stylesheets. Remove that one `<link>` in `index.html` to return to the Version 4 look.
 
 ## Version 4
 

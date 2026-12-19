@@ -1,5 +1,26 @@
 # Changelog
 
+## 5.0 — 2026-12-18
+
+- Apply the team's final visual style (theme-yc.css, loaded last; no behaviour changes).
+- Warm macOS neutrals, SF type, 26px medium headings, black primary buttons, one blue accent (#3f74e6).
+- Wide labelled sidebar with active state; title shown as a pill in the window bar.
+- Blue gradient wallpaper on lock screen and desktop; frosted agent toolbar, cards and toast.
+- My Map nodes become white circles with blue hover/selection; root node in soft blue.
+- Dashboard stat tiles, rounded review table, and composer restyled to match.
+- Onboarding "Choose applications" becomes a single access list: app icon, short type, and an Always / On demand / Off control per app. Visual Studio Code shows "Files and folders to skip" chips (.env and credential files, .gitignore, scratch/ folders). Access levels and skip rules are saved locally; On demand still counts as selected.
+- Capture permissions use the same chip style.
+- Agent navigation bar matches the final prototype: brain (Dashboard), chat (conversation), mic (voice note), divider, red record button. The record button starts, pauses and resumes capture and turns into a pulsing square while recording. Clicking the companion now shows or hides the bar (replaces the separate Hide button). Settings stay available from the workspace sidebar.
+- Agent bar spacing unified (four equal 44px slots, 8px gaps; divider adds no extra space) and icons optically matched.
+- Visual Studio Code window rebuilt in the Dark Modern look: title bar with command center, activity bar, Explorer tree, tabs and breadcrumbs, syntax-highlighted editor with live line numbers and cursor position, Terminal panel with PASS/FAIL badges, and status bar. The task now appears as a VS Code notification with Apply suggested fix and Run tests; Run tests is also in the editor toolbar. Tab inserts two spaces.
+- Post-capture follow-up is now a compact agent question card: "Question 1 of 2", a small diff chip showing the change the agent saw (add.js:2 a - b → a + b), one short question, the answer box, Voice with a live waveform, and Next/Done. Removed the extra heading, progress bar, helper text, labels and "Not recording" line; the ticket progress strip hides while the agent is asking. Questions shortened to "Why did this need to change?" and "How did you know the fix worked?". "Reviewing your session…" shows as a small spinner card first.
+- Agent area scaled down: smaller type and controls in the question card, 38px agent bar buttons with 19px icons, smaller record dot (13px). All floating cards beside the agent (question, ticket progress, daily note, status) now share one 16px radius, surface, border and shadow.
+- One visual language taken from "Choose what it sees": new blue-violet wallpaper; every tab group (Dashboard Today/All, Library scope and filters, app filters) uses the same segmented pill as Always / On demand / Off; Dashboard notes become hairline-separated rows with quiet status text and a grey inset detail panel; stat tiles, setup feature list and app chips use the grey inset; Library cards and setup windows share the white card, hairline and radius. Removed "Demo permissions · No device access".
+- Declutter pass guided by the team's Figma (local capture, confirm ≠ share): removed duplicate map tips, the Dashboard's extra Library link, "Today's next step" heading, demo footnotes and disclaimers, "Open chat" / "My Map" shortcuts that repeat the sidebar, the desktop capture badge (the menu bar already shows it), and code-panel helper lines. Dashboard tiles read Captured / To confirm / Shared. "Upload" / "market" wording became Share / Library throughout. Setup welcome now states the consent promise in one line. Chat opens with "How can I help?" as in the final prototype.
+- "View today's list" now expands into Today's captures beside the agent instead of jumping to the Dashboard. Content rewritten for a COBOL / mainframe developer (PAY-156 S0C7 in PAYB210, copybook PAYREC, SDSF, RC codes, checkpoint restart); identifiers shown in monospace. The agent's question asks for a business rule only the expert knows. Confirm comes before Share with team; Delete became a quiet Discard; a line states that no record data is captured.
+- Fix: the ticket progress strip and daily reminder were not inserted after the agent bar markup changed.
+- Opening an app set to Always starts recording automatically (with a short notice); apps set to On demand open without recording until the record button is pressed.
+
 ## 4.0 — 2026-11-01
 
 - Refine setup with balanced feature tiles and return to the desktop after setup.
