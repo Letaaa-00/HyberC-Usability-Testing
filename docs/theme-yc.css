@@ -838,3 +838,60 @@ input[type=checkbox], input[type=radio] { accent-color: var(--yc-ink) }
 .ob-window .window-footer { padding: 10px 18px !important; min-height: 0 !important; display: flex; align-items: center; justify-content: space-between }
 .ob-window .window-footer .button { min-height: 30px; padding: 5px 12px; font-size: 13px }
 .ob-window .progress-dots { margin: 0 auto }
+
+/* ---------- Onboarding motion (v5.7) ---------- */
+/* Set up capture hero: apps flow into the agent */
+.ob-hero { height: 136px; margin: 2px 0 14px; border-radius: 14px; overflow: hidden; position: relative;
+  background: radial-gradient(70% 90% at 85% 10%, #c7d3f6 0%, rgba(199,211,246,0) 70%), linear-gradient(35deg, #3f4c94 0%, #6576cc 45%, #9aaaea 80%, #bcc8f3 100%) }
+.hero-stage { position: absolute; left: 50%; top: 0; width: 516px; height: 136px; transform: translateX(-50%) }
+.hero-lines { position: absolute; inset: 0; width: 516px; height: 136px }
+.hero-lines path { fill: none; stroke: rgba(255,255,255,.7); stroke-width: 1.4; stroke-dasharray: 3 6; stroke-linecap: round; opacity: 0;
+  animation: hero-line-in .5s .55s ease-out forwards, hero-flow 1.4s linear infinite }
+.hero-lines path:nth-child(2) { animation-delay: .65s, 0s } .hero-lines path:nth-child(3) { animation-delay: .75s, 0s }
+.hero-app { position: absolute; left: 60px; width: 34px; height: 34px; border-radius: 9px; overflow: hidden; background: #fff;
+  box-shadow: 0 4px 12px rgba(20,24,60,.25); opacity: 0; animation: hero-app-in .45s cubic-bezier(.2,.8,.2,1) forwards, hero-ping 3.6s ease-in-out infinite }
+.hero-app img { width: 100%; height: 100%; object-fit: cover; display: block }
+.hero-app.h1 { top: 15px; animation-delay: .1s, 1.4s } .hero-app.h2 { top: 51px; animation-delay: .2s, 2.6s } .hero-app.h3 { top: 87px; animation-delay: .3s, 3.8s }
+.hero-agent { position: absolute; left: 352px; top: 22px; width: 56px; height: 56px; opacity: 0;
+  animation: hero-agent-in .55s .35s cubic-bezier(.2,.8,.2,1) forwards }
+.hero-agent img { width: 100%; height: 100%; display: block; filter: drop-shadow(0 6px 10px rgba(20,24,60,.25)); animation: hero-float 3.2s 1s ease-in-out infinite }
+.hero-bar { position: absolute; left: 342px; top: 90px; height: 22px; padding: 0 8px; display: flex; align-items: center; gap: 7px; border-radius: 11px;
+  background: rgba(246,244,250,.92); box-shadow: 0 4px 12px rgba(20,24,60,.2); opacity: 0; animation: hero-app-in .45s .6s ease-out forwards }
+.hero-bar i { width: 8px; height: 8px; border-radius: 3px; border: 1.3px solid #3c3c3e; box-sizing: border-box }
+.hero-bar b { width: 8px; height: 8px; border-radius: 50%; background: #ea4b3c; margin-left: 2px; animation: hero-rec 1.4s ease-in-out infinite }
+@keyframes hero-app-in { from { opacity: 0; transform: translateX(-10px) scale(.9) } to { opacity: 1; transform: none } }
+@keyframes hero-agent-in { from { opacity: 0; transform: scale(.6) } to { opacity: 1; transform: none } }
+@keyframes hero-line-in { to { opacity: 1 } }
+@keyframes hero-flow { to { stroke-dashoffset: -18 } }
+@keyframes hero-float { 0%, 100% { transform: translateY(0) } 50% { transform: translateY(-4px) } }
+@keyframes hero-ping { 0%, 88%, 100% { box-shadow: 0 4px 12px rgba(20,24,60,.25) } 94% { box-shadow: 0 0 0 4px rgba(255,255,255,.45), 0 4px 12px rgba(20,24,60,.25) } }
+@keyframes hero-rec { 50% { opacity: .35 } }
+
+/* Step changes */
+.ob-enter.ob-pop { animation: ob-pop .32s cubic-bezier(.2,.8,.2,1) both }
+.ob-enter.ob-fwd :is(.ob-content, .apps-content) > :not(.ob-list):not(.access-list):not(#app-list) { animation: ob-in-right .32s cubic-bezier(.2,.8,.2,1) both }
+.ob-enter.ob-back :is(.ob-content, .apps-content) > :not(.ob-list):not(.access-list):not(#app-list) { animation: ob-in-left .32s cubic-bezier(.2,.8,.2,1) both }
+/* Rows rise one after another */
+.ob-enter :is(.ob-row, .access-item) { animation: ob-rise .38s cubic-bezier(.2,.8,.2,1) both }
+.ob-enter :is(.ob-row, .access-item):nth-child(1) { animation-delay: .08s } .ob-enter :is(.ob-row, .access-item):nth-child(2) { animation-delay: .14s }
+.ob-enter :is(.ob-row, .access-item):nth-child(3) { animation-delay: .2s } .ob-enter :is(.ob-row, .access-item):nth-child(4) { animation-delay: .26s }
+.ob-enter :is(.ob-row, .access-item):nth-child(5) { animation-delay: .32s } .ob-enter :is(.ob-row, .access-item):nth-child(6) { animation-delay: .38s }
+.ob-enter :is(.ob-row, .access-item):nth-child(n+7) { animation-delay: .44s }
+.ob-window.ios-welcome.ob-enter .ob-row:nth-child(1) { animation-delay: .7s } .ob-window.ios-welcome.ob-enter .ob-row:nth-child(2) { animation-delay: .8s } .ob-window.ios-welcome.ob-enter .ob-row:nth-child(3) { animation-delay: .9s }
+/* Done: check draws in */
+.ob-enter .ob-done .complete-icon { animation: ob-check-pop .4s .05s cubic-bezier(.2,.8,.2,1.4) both }
+.ob-enter .ob-done .complete-icon path { stroke-dasharray: 22; stroke-dashoffset: 22; animation: ob-draw .35s .3s ease-out forwards }
+/* Radio and segmented feel */
+.ob-radio { transition: border-width .18s cubic-bezier(.2,.8,.2,1), border-color .18s }
+.segmented button { transition: background .18s, color .18s, box-shadow .18s }
+.ob-row.ob-option { transition: background .15s }
+.skip-panel { animation: ob-rise .25s ease-out both }
+@keyframes ob-pop { from { opacity: 0; transform: translateY(8px) scale(.97) } to { opacity: 1; transform: none } }
+@keyframes ob-in-right { from { opacity: 0; transform: translateX(18px) } to { opacity: 1; transform: none } }
+@keyframes ob-in-left { from { opacity: 0; transform: translateX(-18px) } to { opacity: 1; transform: none } }
+@keyframes ob-rise { from { opacity: 0; transform: translateY(6px) } to { opacity: 1; transform: none } }
+@keyframes ob-check-pop { from { transform: scale(.4); opacity: 0 } to { transform: none; opacity: 1 } }
+@keyframes ob-draw { to { stroke-dashoffset: 0 } }
+@media (prefers-reduced-motion: reduce) {
+  .ob-hero *, .ob-enter, .ob-enter *, .skip-panel { animation: none !important; opacity: 1 !important; transform: none !important; stroke-dashoffset: 0 !important }
+}
