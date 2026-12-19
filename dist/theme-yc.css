@@ -1232,3 +1232,6 @@ input[type=checkbox], input[type=radio] { accent-color: var(--yc-ink) }
 @media (max-width: 900px) { .chat-groups { grid-template-columns: 1fr } }
 .chat-app .chat-messages { max-height: none !important; overflow: visible !important }
 .chat-message p { line-height: 1.6 !important }
+
+/* v5.18 Step change: the window itself must not replay its pop-in on every step (caused a flash at 01→02) */
+.modal-layer .window.ob-enter:is(.ob-fwd, .ob-back) { animation: none !important }
