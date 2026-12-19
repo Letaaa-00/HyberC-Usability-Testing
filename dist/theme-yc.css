@@ -902,10 +902,3 @@ input[type=checkbox], input[type=radio] { accent-color: var(--yc-ink) }
 .ob-complete .ob-done h1 { text-align: center !important; font-size: 19px !important }
 .ob-complete .ob-done .complete-icon { width: 44px !important; height: 44px !important }
 .ob-complete .ob-done .complete-icon .icon { width: 22px; height: 22px; stroke-width: 2 }
-
-/* ---------- Desktop like a real Mac (v5.8): files on the right, apps in the Dock ---------- */
-.menubar > strong { font-weight: 700; margin-left: 6px }
-.dock-logo { width: 100%; height: 100%; display: grid; place-items: center; box-sizing: border-box; padding: 18%; border-radius: 22%; background: #fff; box-shadow: 0 1px 2px rgba(0,0,0,.15) }
-.dock-logo img { width: 100%; height: 100%; object-fit: contain }
-.desktop-files { top: 46px !important; right: 18px !important; gap: 14px !important; align-items: center }
-.desktop-files .desktop-file > span:last-child { font-size: 11.5px; text-shadow: 0 1px 2px rgba(20,24,60,.45) }
