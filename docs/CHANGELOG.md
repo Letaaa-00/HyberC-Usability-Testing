@@ -81,3 +81,8 @@ Initial desktop knowledge-capture prototype and GitHub Pages publication.
 ## Version 5.10
 - When the test job passes and the business rule is confirmed, the ticket moves to Complete and a report opens: Summary, Why (the expert's answer), Captured timeline, Add a note, then Confirm / Edit / Open Ticket / Share with Team / Delete.
 - The agent now sits bottom-right by default and can be dragged by the pet, the progress card or the pill; its position is kept between screens.
+
+## Version 5.11
+- The agent now asks as soon as you change any line of code, not only the suggested fix. The end-of-session questions are gone for VS Code.
+- The ticket-complete report is green (check, status, timeline) instead of yellow.
+- Dashboard is now Tickets: a Jira-style board (To Do, In Progress, Resolved, Done) with the knowledge status of each ticket and a search box. PAY-156 moves across the board as the demo runs. The old notes list sits below as "Captured notes to review".
