@@ -1044,3 +1044,106 @@ input[type=checkbox], input[type=radio] { accent-color: var(--yc-ink) }
 .tickets-page #dashboard-notes { margin-top: 18px }
 .tickets-page .dashboard-heading h1 { margin: 0 !important; line-height: 1.15 }
 .tickets-page .dashboard-heading p { margin: 8px 0 0 !important }
+
+/* ===== v5.12 · Case page: Overview + Cross-reference ===== */
+.nb-body:has(.cm-page) { display: block !important; overflow: auto; background: #fff }
+.cm-page { max-width: 1240px; margin: 0 auto; padding: 22px 40px 56px; font-family: var(--yc-font); color: var(--yc-ink) }
+.cm-top { display: flex; align-items: center; justify-content: space-between }
+.cm-back { border: 0; background: none; font: 15px var(--yc-font); color: var(--yc-muted-2, #6b6b70); cursor: pointer; padding: 6px 4px; border-radius: 8px }
+.cm-back:hover { color: var(--yc-ink) }
+.cm-send { height: 38px; padding: 0 16px; border-radius: 10px; border: 0; background: var(--yc-ink); color: #fff; font: 500 14px var(--yc-font); cursor: pointer; display: inline-flex; align-items: center; gap: 8px }
+.cm-send:hover { background: #3a3a3c }
+.cm-title { margin: 30px 0 4px; font-size: 46px; line-height: 1.08; font-weight: 500; letter-spacing: -.03em }
+.cm-sub { margin: 0 0 22px; color: var(--yc-muted); font-size: 15px }
+.cm-tabs { display: flex; gap: 26px; border-bottom: 1px solid var(--yc-line) }
+.cm-tabs button { border: 0; background: none; padding: 8px 0 12px; font: 16px var(--yc-font); color: var(--yc-muted); cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px }
+.cm-tabs button.on { color: var(--yc-ink); border-bottom-color: var(--yc-ink) }
+.cm-overview { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 40px; margin-top: 24px; align-items: start }
+.cm-rows { margin: 0 }
+.cm-rows > div { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 12px; padding: 18px 0; border-bottom: 1px solid var(--yc-line); align-items: start }
+.cm-rows dt, .cm-sec { font: 12.5px/1.6 'SF Mono', Menlo, monospace; letter-spacing: .1em; color: #77777c }
+.cm-rows dd { margin: 0; font-size: 15px; line-height: 1.5 }
+.cm-state { margin-left: 8px; padding: 2px 9px; border-radius: 999px; font-size: 12px; background: var(--yc-fill); color: #6b6b70 }
+.cm-state.ok { background: #e6f4ea; color: #1e7a3c }
+.cm-rule { font-size: 16px !important; line-height: 1.5 }
+.cm-touch { display: flex; flex-wrap: wrap; gap: 10px }
+.cm-touch span { display: flex; flex-direction: column; align-items: center; gap: 6px }
+.cm-touch i { width: 62px; height: 40px; border-radius: 9px; display: grid; place-items: center; font: 600 11px 'SF Mono', Menlo, monospace; font-style: normal; letter-spacing: .06em; color: #fff; background: var(--c) }
+.cm-touch small { font: 10.5px 'SF Mono', Menlo, monospace; letter-spacing: .06em; color: #77777c }
+.cm-chips { display: flex; flex-wrap: wrap; gap: 8px }
+.cm-chip { display: inline-flex; align-items: center; gap: 8px; height: 32px; padding: 0 10px; border: 1px solid #cfcfcc; border-radius: 6px; background: #fff; font: 12.5px 'SF Mono', Menlo, monospace; letter-spacing: .06em; color: var(--yc-ink) }
+.cm-chip button { border: 0; background: none; padding: 0; color: #8e8e93; font-size: 14px; cursor: pointer; line-height: 1 }
+.cm-chip button:hover { color: #c4372c }
+.cm-chip.add { border-style: dashed; color: #8e8e93; cursor: pointer; width: 34px; justify-content: center; padding: 0; font-size: 16px }
+.cm-chip.add:hover { border-color: var(--yc-accent); color: var(--yc-accent) }
+.cm-add-input { height: 32px; padding: 0 10px; border: 1px solid var(--yc-accent); border-radius: 6px; font: 12.5px 'SF Mono', Menlo, monospace; letter-spacing: .06em; text-transform: uppercase; outline: 0; width: 190px }
+.cm-sec { margin: 30px 0 10px }
+.cm-ann { list-style: none; margin: 0; padding: 0 }
+.cm-annrow { border-top: 1px solid var(--yc-line); transition: background .15s }
+.cm-annrow:last-child { border-bottom: 1px solid var(--yc-line) }
+.cm-annrow > button { width: 100%; display: grid; grid-template-columns: 52px minmax(0, 1fr) auto; gap: 14px; align-items: center; padding: 12px 4px; border: 0; background: none; text-align: left; cursor: pointer; font: inherit }
+.cm-annrow > button > i { width: 52px; height: 44px; border-radius: 9px; display: grid; place-items: center; font: 600 11px 'SF Mono', Menlo, monospace; font-style: normal; color: var(--c); background: color-mix(in srgb, var(--c) 12%, #fff); border: 1px solid color-mix(in srgb, var(--c) 30%, #fff) }
+.cm-annrow strong { display: block; font-size: 16px; font-weight: 500 }
+.cm-annrow small { display: block; color: var(--yc-muted); font-size: 14px }
+.cm-pill { padding: 3px 8px; border: 1px solid color-mix(in srgb, var(--c) 55%, #fff); border-radius: 5px; font: 500 11px 'SF Mono', Menlo, monospace; letter-spacing: .08em; color: var(--c) }
+.cm-annrow > p { margin: 0 0 14px 66px; padding: 10px 12px; border-radius: 10px; background: var(--yc-side); font-size: 14px; line-height: 1.5; color: #3a3a3c }
+.cm-annrow.is-on, .cm-annrow.is-sel { background: #fafaf9 }
+.cm-code { position: sticky; top: 14px; border-radius: 16px; overflow: hidden; background: #1e1e1e; color: #ccc; border: 1px solid #2b2b2b; display: flex; flex-direction: column; max-height: calc(100vh - 160px) }
+.cm-code header { height: 44px; flex: none; display: flex; align-items: center; justify-content: space-between; padding: 0 12px 0 18px; background: #232323; border-bottom: 1px solid #2b2b2b; font-size: 13px; color: #e7e7e7 }
+.cm-code header i { font-style: normal; color: #77777c; margin-left: 8px }
+.cm-copy { height: 28px; padding: 0 12px; border-radius: 8px; border: 1px solid #3c3c3c; background: #2c2c2e; color: #ddd; font: 12.5px var(--yc-font); cursor: pointer }
+.cm-copy:hover { background: #38383a }
+.cm-lines { overflow: auto; padding: 10px 0 14px; font: 13.5px/24px Menlo, 'SF Mono', Monaco, monospace }
+.cm-line { position: relative; display: flex; align-items: center; padding-right: 130px; white-space: pre; border-left: 3px solid transparent }
+.cm-n { width: 52px; flex: none; text-align: right; padding-right: 18px; color: #6e7681; user-select: none }
+.cm-line code { font: inherit; color: #ccc }
+.cm-line.ann { cursor: pointer; border-left-color: var(--c); background: color-mix(in srgb, var(--c) 9%, transparent) }
+.cm-line.ann.is-on, .cm-line.ann.is-sel { background: color-mix(in srgb, var(--c) 24%, transparent) }
+.cm-tag { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); padding: 1px 7px; border-radius: 4px; font: 500 10px/16px 'SF Mono', Menlo, monospace; letter-spacing: .08em; color: var(--c); border: 1px solid color-mix(in srgb, var(--c) 60%, #1e1e1e); background: #1e1e1e }
+
+.cm-xref { position: relative; margin-top: 24px }
+.cm-view { position: relative; overflow: hidden; border: 1px solid var(--yc-line); border-radius: 18px; background: #fbfbfa; background-image: radial-gradient(#e6e6e3 1px, transparent 1px); background-size: 22px 22px; touch-action: none; cursor: default }
+.cm-xref:has(.cm-toolbar [data-cm-tool="hand"].on) .cm-view { cursor: grab }
+.cm-art { position: absolute; left: 0; top: 12px; transform-origin: 0 0 }
+.cm-edges, .cm-svg, .cm-labels { position: absolute; left: 0; top: 0; pointer-events: none }
+.cm-labels { z-index: 4 }
+.cm-svg line { stroke: #b4b4b0; stroke-width: 1.5 } .cm-svg line.hot { stroke: #3f74e6; stroke-width: 2 } .cm-svg line.dim { opacity: .25 }
+.cm-elabel { position: absolute; transform: translate(-50%, -50%); padding: 3px 11px; border-radius: 999px; border: 1px solid #dcdcd8; background: #fff; font-size: 13px; color: #3a3a3c; white-space: nowrap; pointer-events: none }
+.cm-elabel.hot { border-color: #3f74e6; color: #3f74e6 } .cm-elabel.dim { opacity: .3 }
+.cm-node { position: absolute; box-sizing: border-box; padding: 18px 16px 14px; border-radius: 14px; background: #fff; border: 1px solid #e4e4e1; box-shadow: 0 2px 10px rgba(30, 30, 40, .06); overflow: hidden; cursor: grab; transition: opacity .2s, box-shadow .2s; user-select: none }
+.cm-node.dragging { box-shadow: 0 16px 40px rgba(30, 30, 50, .2); z-index: 3; cursor: grabbing }
+.cm-node.is-sel { border-color: #3f74e6; box-shadow: 0 0 0 3px rgba(63, 116, 230, .14), 0 8px 24px rgba(30, 30, 50, .1) }
+.cm-node.dim { opacity: .5 }
+.cm-ntag { position: absolute; left: 12px; top: -1px; padding: 0 7px; border: 1px solid var(--c); border-top: 0; border-radius: 0 0 6px 6px; background: #fff; font: 500 10px/17px 'SF Mono', Menlo, monospace; letter-spacing: .08em; color: var(--c) }
+.cm-node header { margin: 6px 0 8px }
+.cm-node header strong { display: block; font-size: 15px; font-weight: 500 }
+.cm-node header small { color: var(--yc-muted); font-size: 12.5px }
+.cm-node p { margin: 0; font-size: 13px; line-height: 1.45; color: #4a4a4d }
+.cm-quote { font-family: Georgia, 'Times New Roman', serif; font-style: italic; font-size: 14.5px !important; line-height: 1.5 !important; color: #3a3a3c !important }
+.cm-snip { margin: 0; padding: 8px 0; border-radius: 9px; background: #1e1e1e; color: #ccc; font: 12px/19px Menlo, 'SF Mono', monospace; overflow: hidden }
+.cm-snip > span { display: block; padding: 0 10px; white-space: pre }
+.cm-snip > span.hl { background: color-mix(in srgb, var(--c) 22%, transparent); box-shadow: inset 3px 0 0 var(--c) }
+.cm-snip.plain { padding: 8px 10px; white-space: pre; color: #ccc } .cm-snip mark { background: rgba(63, 116, 230, .35); color: #fff; border-radius: 3px; padding: 0 2px }
+.cm-toolbar { position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%); display: flex; align-items: center; gap: 4px; padding: 6px; border-radius: 16px; background: rgba(255, 255, 255, .96); border: 1px solid var(--yc-line); box-shadow: 0 8px 28px rgba(30, 30, 40, .12) }
+.cm-toolbar button { height: 38px; min-width: 38px; padding: 0 12px; border: 0; border-radius: 10px; background: none; font: 500 14px var(--yc-font); color: var(--yc-ink); cursor: pointer; display: inline-grid; place-items: center }
+.cm-toolbar button svg { width: 19px; height: 19px }
+.cm-toolbar button:hover { background: var(--yc-fill) } .cm-toolbar button.on { background: #ececeb } .cm-toolbar button[disabled] { opacity: .35; cursor: default }
+.cm-toolbar i { width: 1px; height: 22px; background: var(--yc-line); margin: 0 4px }
+@media (max-width: 1100px) { .cm-overview { grid-template-columns: 1fr } .cm-code { position: static; max-height: 440px } .cm-title { font-size: 36px } }
+
+.cm-sec { margin: 36px 0 12px !important }
+.cm-back, .cm-send, .cm-copy, .cm-tabs button, .cm-annrow > button, .cm-toolbar button, .cm-chip.add, .cm-chip button { font-family: var(--yc-font) }
+.cm-send { background: var(--yc-ink) !important; color: #fff !important; border: 0 !important; border-radius: 10px !important; padding: 0 16px !important }
+.cm-back { background: none !important; border: 0 !important; color: #6b6b70 !important }
+.cm-chip.add { border: 1px dashed #c5c5c1 !important; background: #fff !important; border-radius: 6px !important }
+.cm-chip button { background: none !important; border: 0 !important }
+.cm-copy { background: #2c2c2e !important; border: 1px solid #3c3c3c !important; color: #ddd !important; border-radius: 8px !important }
+.cm-tabs button { background: none !important; border: 0 !important; border-bottom: 2px solid transparent !important; border-radius: 0 !important }
+.cm-tabs button.on { border-bottom-color: var(--yc-ink) !important }
+.cm-annrow > button { background: none !important; border: 0 !important }
+.cm-toolbar button { background: none !important; border: 0 !important } .cm-toolbar button.on { background: #ececeb !important }
+.cm-svg { width: 1280px !important; height: 740px !important; overflow: visible }
+.cm-snip { background: #1e1e1e !important; color: #d4d4d4 !important; border: 0 !important }
+.cm-snip > span { color: #d4d4d4 }
+.cm-snip > span .t-kw { color: #7cb7ff } .cm-snip > span .t-var { color: #9cdcfe } .cm-snip > span .t-fn { color: #dcdcaa } .cm-snip > span .t-num { color: #b5cea8 }
+.cm-snip.plain { color: #d4d4d4 !important }

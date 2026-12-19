@@ -86,3 +86,6 @@ Initial desktop knowledge-capture prototype and GitHub Pages publication.
 - The agent now asks as soon as you change any line of code, not only the suggested fix. The end-of-session questions are gone for VS Code.
 - The ticket-complete report is green (check, status, timeline) instead of yellow.
 - Dashboard is now Tickets: a Jira-style board (To Do, In Progress, Resolved, Done) with the knowledge status of each ticket and a search box. PAY-156 moves across the board as the demo runs. The old notes list sits below as "Captured notes to review".
+
+## 5.12
+- My Map cases now open a case page for the code: **Overview** (ticket, rule, touches, keep/avoid, annotated lines beside read-only code) and **Cross-reference** (draggable canvas linking PAYB210, PAYREC, PAYB300, the error file, the bank rule, the nightly job and the test run).
