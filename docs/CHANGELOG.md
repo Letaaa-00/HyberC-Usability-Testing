@@ -76,3 +76,4 @@ Initial desktop knowledge-capture prototype and GitHub Pages publication.
 - VS Code is now a minimal window: one COBOL function, large type, current-line bar, no sidebar, tabs or status bar.
 - Run test job and Apply suggested fix moved into the title bar; test output slides in only after a run.
 - Agent pet and nav bar float inside the window on the right.
+- Source is now a full PAYB210 (about 40 lines); the editor opens scrolled to the line the agent is watching.
