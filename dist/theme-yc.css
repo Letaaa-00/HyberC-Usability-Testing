@@ -801,3 +801,40 @@ input[type=checkbox], input[type=radio] { accent-color: var(--yc-ink) }
 .skip-panel .folder-change { margin-left: auto; height: 24px; font-size: 12px }
 .skip-panel .skip-label { margin: 0 0 8px; font-size: 12px; color: var(--yc-muted); min-width: 92px }
 .skip-panel .folder-line .skip-label { margin: 0 }
+
+/* ---------- Onboarding steps 1, 2 and done: same card as step 3 (v5.6) ---------- */
+.ob-window { width: 560px !important; max-width: calc(100vw - 32px) !important; height: auto !important; max-height: min(600px, calc(100vh - 110px)) !important; border-radius: 20px !important; display: flex !important; flex-direction: column }
+.ob-window .window-titlebar { height: 38px !important; min-height: 0 !important }
+.ob-content { padding: 16px 22px 6px; overflow: auto; flex: 1 1 auto; min-height: 0; text-align: left }
+.ob-content h1 { margin: 0 0 4px !important; font: 500 19px/1.25 var(--yc-font) !important; letter-spacing: -.01em !important; color: var(--yc-ink); text-align: left !important }
+.ob-intro { margin: 0 0 8px; font-size: 13px; line-height: 1.45; color: var(--yc-muted) }
+.ob-list { display: flex !important; flex-direction: column !important; gap: 0 !important; background: none !important; border: 0 !important; padding: 0 !important; margin: 0 !important; grid-template-columns: none !important }
+.ob-row { display: flex !important; align-items: center; gap: 12px; padding: 12px 0 !important; margin: 0 !important; border: 0 !important; border-top: 1px solid var(--yc-line) !important; border-radius: 0 !important; background: none !important; box-shadow: none !important; text-align: left; flex-direction: row !important; width: auto !important; min-height: 0 !important }
+.ob-row:first-child { border-top: 0 !important }
+.ob-tile { width: 32px; height: 32px; flex: none; display: grid; place-items: center; border-radius: 8px; background: var(--yc-side); border: 1px solid var(--yc-line); color: var(--yc-ink-2) }
+.ob-tile .icon { width: 17px; height: 17px; stroke-width: 1.6 }
+.ob-text { flex: 1; min-width: 0 }
+.ob-text h3 { margin: 0 0 1px !important; font: 500 14.5px/1.3 var(--yc-font) !important; color: var(--yc-ink) }
+.ob-text p { margin: 0 !important; font: 400 12.5px/1.4 var(--yc-font) !important; color: var(--yc-muted) !important }
+/* step 2 options: row + radio on the right */
+.ob-option { cursor: pointer; position: relative }
+.ob-option input { position: absolute; opacity: 0; width: 1px; height: 1px }
+.ob-option > .icon { display: none }
+.ob-radio { width: 18px; height: 18px; flex: none; border-radius: 50%; border: 1.5px solid #c9c9c5; box-sizing: border-box; transition: border .15s }
+.ob-option.selected .ob-radio, .ob-option:has(input:checked) .ob-radio { border: 5px solid var(--yc-ink) }
+.ob-option:has(input:focus-visible) .ob-radio { outline: 2px solid var(--yc-accent); outline-offset: 2px }
+.ob-option:hover .ob-tile { background: #fff }
+.mode-card.ob-option.selected { box-shadow: none !important; background: none !important }
+/* done */
+.ob-done { display: flex; align-items: center; gap: 10px; margin-bottom: 4px }
+.ob-done h1 { margin: 0 !important }
+.ob-done .complete-icon { width: 24px !important; height: 24px !important; margin: 0 !important; flex: none; display: grid; place-items: center; border-radius: 50%; background: #e6f4ea !important; color: #1e7a3c !important }
+.ob-done .complete-icon .icon { width: 14px; height: 14px }
+.ob-apps .software-icon { width: 32px !important; height: 32px !important; border-radius: 8px !important }
+.ob-apps .software-icon.has-art.logo { padding: 5px }
+.ob-apps .software-icon.has-art.logo.png { padding: 0 }
+.ob-level { font-size: 12.5px; color: var(--yc-muted); white-space: nowrap }
+/* footers shared with step 3 */
+.ob-window .window-footer { padding: 10px 18px !important; min-height: 0 !important; display: flex; align-items: center; justify-content: space-between }
+.ob-window .window-footer .button { min-height: 30px; padding: 5px 12px; font-size: 13px }
+.ob-window .progress-dots { margin: 0 auto }
