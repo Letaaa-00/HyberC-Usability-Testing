@@ -71,3 +71,8 @@
 ## 1.0
 
 Initial desktop knowledge-capture prototype and GitHub Pages publication.
+
+## Version 5.9
+- VS Code is now a minimal window: one COBOL function, large type, current-line bar, no sidebar, tabs or status bar.
+- Run test job and Apply suggested fix moved into the title bar; test output slides in only after a run.
+- Agent pet and nav bar float inside the window on the right.

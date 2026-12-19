@@ -944,3 +944,31 @@ input[type=checkbox], input[type=radio] { accent-color: var(--yc-ink) }
 .desktop-agent .live-ask .ask-diff ins { white-space: normal }
 .desktop-agent .live-ask .ask-diff { flex-direction: column; align-items: flex-start; gap: 2px }
 .desktop-agent .live-ask .ask-diff ins { white-space: nowrap }
+
+/* ===== v5.9 · Minimal VS Code (one function, current line, floating agent) ===== */
+.code-window.vsc-min { --ln: 26px; --pt: 24px; background: #1e1e1e !important; border-radius: 14px !important }
+.vsc-min .vsc-titlebar { height: 52px; grid-template-columns: 76px 1fr auto; padding: 0 16px 0 20px; background: #232323; border-bottom: 1px solid #2a2a2a }
+.vsc-min .vsc-title { justify-self: center; color: #8e8e93; font-size: 13px; font-weight: 500; letter-spacing: .01em }
+.vsc-min .vsc-title i { font-style: normal; color: #5f5f64; margin-left: 8px }
+.vsc-min .vsc-actions { display: flex; align-items: center; gap: 8px }
+.vsc-min .vsc-ticket { color: #8e8e93; font-size: 12px; margin-right: 6px; padding: 3px 9px; border-radius: 999px; background: #2e2e30 }
+.vsc-min .vsc-btn { height: 28px; display: inline-flex; align-items: center; gap: 5px; border-radius: 8px }
+.vsc-min .vsc-btn .vi { width: 12px; height: 12px; fill: currentColor; stroke: none }
+.vsc-min .vsc-editor { overflow: hidden; background: #1e1e1e !important }
+.vsc-min .vsc-gutter, .vsc-min .vsc-hl, .vsc-min .vsc-code textarea { font: 15px/var(--ln) Menlo, 'SF Mono', Monaco, Consolas, monospace !important }
+.vsc-min .vsc-gutter { width: 84px !important; padding: var(--pt) 26px 0 0 !important; position: relative; z-index: 1 }
+.vsc-min .vsc-gutter span:nth-child(2) { color: inherit }
+.vsc-min .vsc-gutter span.cur { color: #f2f2f7 }
+.vsc-min .vsc-code { position: relative; z-index: 1 }
+.vsc-min .vsc-hl, .vsc-min .vsc-code textarea { padding: var(--pt) 24px 0 2px !important }
+.vsc-curline { position: absolute; left: 0; right: 0; top: 0; height: var(--ln); background: #2a3354; z-index: 0; pointer-events: none; transition: transform .22s cubic-bezier(.3,.7,.2,1) }
+.vsc-min .vsc-panel { display: none !important }
+.vsc-min .vsc-panel.show { display: flex !important; flex: 0 0 auto !important; max-height: 38%; background: #232323 !important; border-top: 1px solid #2a2a2a !important }
+.vsc-min .vsc-panel > header { height: 30px; padding: 0 18px !important; font-size: 11px; letter-spacing: .06em }
+.vsc-min .vsc-panel > header > strong { box-shadow: none; color: #8e8e93 !important }
+.vsc-min .vsc-panel #test-output { padding: 2px 18px 12px !important; font-size: 13px !important; line-height: 20px !important }
+@media (max-width: 1100px) { .vsc-min .vsc-ticket { display: none } }
+
+/* Agent floats inside the window, on the right-hand side, vertically centred */
+.code-window.vsc-min ~ .desktop-agent { right: 23% !important; bottom: auto !important; top: 17% !important; z-index: 6 }
+.code-window.vsc-min ~ .desktop-agent .pet-image { filter: drop-shadow(0 8px 14px rgba(70, 150, 230, .35)) }
