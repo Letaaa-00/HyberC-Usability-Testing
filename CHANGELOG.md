@@ -98,3 +98,6 @@ Initial desktop knowledge-capture prototype and GitHub Pages publication.
 
 ## 5.15
 - Case page: code panel is light and on the left; hovering any line explains it. Added NAMING, STRUCTURE and DATA rows and annotations.
+
+## 5.16
+- Cross-reference: cleaner cards and curved links; experts can add notes (attached to a card), connect any two cards with a label, rename or delete connections, and undo. Saved in the browser.

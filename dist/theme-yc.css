@@ -1142,7 +1142,7 @@ input[type=checkbox], input[type=radio] { accent-color: var(--yc-ink) }
 .cm-tabs button.on { border-bottom-color: var(--yc-ink) !important }
 .cm-annrow > button { background: none !important; border: 0 !important }
 .cm-toolbar button { background: none !important; border: 0 !important } .cm-toolbar button.on { background: #ececeb !important }
-.cm-svg { width: 1280px !important; height: 740px !important; overflow: visible }
+.cm-svg { overflow: visible }
 .cm-snip { background: #1e1e1e !important; color: #d4d4d4 !important; border: 0 !important }
 .cm-snip > span { color: #d4d4d4 }
 .cm-snip > span .t-kw { color: #7cb7ff } .cm-snip > span .t-var { color: #9cdcfe } .cm-snip > span .t-fn { color: #dcdcaa } .cm-snip > span .t-num { color: #b5cea8 }
@@ -1185,3 +1185,38 @@ input[type=checkbox], input[type=radio] { accent-color: var(--yc-ink) }
 .cm-flow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px }
 .cm-flow i { font: 500 11.5px 'SF Mono', Menlo, monospace; font-style: normal; letter-spacing: .04em; border: 1px solid var(--yc-line); border-radius: 6px; padding: 4px 8px; background: #fff }
 .cm-flow b { color: #b0b0b5; font-weight: 400 }
+
+/* v5.16 Cross-reference: cleaner cards, curved links, editable notes */
+.cm-hint { margin: 0 0 10px; font-size: 13.5px; color: var(--yc-muted) }
+.cm-view { background: #fafaf9 !important; background-image: radial-gradient(#e4e4e1 1px, transparent 1px) !important; background-size: 24px 24px !important }
+.cm-nodes { position: absolute; left: 0; top: 0 }
+.cm-svg path { fill: none; stroke: #c3c3c8; stroke-width: 1.6; transition: opacity .2s } .cm-svg path.hot { stroke: #3f74e6; stroke-width: 2 } .cm-svg path.dim { opacity: .25 } .cm-svg path.user { stroke-dasharray: 5 4 }
+.cm-elabel { pointer-events: auto !important; cursor: pointer; font: 500 12.5px var(--yc-font) !important; color: #5a5a5f !important; padding: 4px 11px !important; box-shadow: 0 1px 4px rgba(30,30,40,.06) }
+.cm-elabel:hover { border-color: #3f74e6 !important; color: #3f74e6 !important }
+.cm-elabel.user { border-style: dashed !important }
+.cm-elabel.editing { display: inline-flex; align-items: center; gap: 4px; padding: 3px 4px 3px 10px !important; border-color: #3f74e6 !important; box-shadow: 0 0 0 3px rgba(63,116,230,.14) }
+.cm-elabel input { border: 0; outline: 0; background: none; font: 500 12.5px var(--yc-font); width: 130px; color: var(--yc-ink) }
+.cm-elabel button { width: 20px; height: 20px; border: 0; border-radius: 50%; background: #f1f1f0; color: #6b6b70; cursor: pointer; font-size: 13px; line-height: 1; padding: 0 }
+.cm-elabel button:hover { background: #fde4e1; color: #c2382b }
+.cm-node { padding: 14px 16px 14px !important; border-radius: 16px !important; border-color: #e6e6e3 !important; box-shadow: 0 1px 2px rgba(30,30,40,.05), 0 6px 18px rgba(30,30,40,.05) !important }
+.cm-node.is-sel { border-color: #3f74e6 !important; box-shadow: 0 0 0 3px rgba(63,116,230,.16), 0 10px 28px rgba(30,30,50,.1) !important }
+.cm-node.link-from { border-color: #3f74e6 !important; border-style: dashed !important }
+.cm-ntag { display: none !important }
+.cm-nhead { display: flex; align-items: center; gap: 7px; margin-bottom: 8px; font: 500 10.5px/1 'SF Mono', Menlo, monospace; letter-spacing: .09em; color: var(--c) }
+.cm-nhead i { width: 7px; height: 7px; border-radius: 50%; background: var(--c) }
+.cm-node header { margin: 0 0 10px !important }
+.cm-snip { background: #f5f5f4 !important; color: #3a3a3c !important; border: 1px solid #ececea !important; font-size: 11.5px !important }
+.cm-snip.plain, .cm-snip > span { color: #3a3a3c !important }
+.cm-snip .t-kw { color: #6a4fc9 !important } .cm-snip .t-var { color: #1f6fb5 !important } .cm-snip .t-fn { color: #9a6b00 !important } .cm-snip .t-num { color: #2a8a5a !important }
+.cm-snip > span.hl { background: color-mix(in srgb, var(--c) 13%, #fff) !important }
+.cm-snip mark { background: #dbe6ff !important; color: #1f4fb5 !important }
+.cm-note { background: #f3f6fc !important; border-color: #d9e2f3 !important; padding: 10px 12px 12px !important; display: flex; flex-direction: column; cursor: grab }
+.cm-note header { display: flex; align-items: center; justify-content: space-between; margin: 0 0 6px !important; font: 500 10.5px/1 'SF Mono', Menlo, monospace; letter-spacing: .09em; color: #5b78b8 }
+.cm-note header button { width: 22px; height: 22px; border: 0; border-radius: 50%; background: transparent; color: #7f8fb0; cursor: pointer; font-size: 15px; line-height: 1; padding: 0 } .cm-note header button:hover { background: #e3e9f6 }
+.cm-note textarea { flex: 1; width: 100%; resize: none; border: 0; outline: 0; background: transparent; font: 14px/1.45 var(--yc-font); color: #2c3a55; cursor: text; padding: 0 }
+.cm-note textarea::placeholder { color: #9aa7c2 }
+.cm-toolbar button span { margin-left: 6px; font-size: 14px }
+.cm-toolbar button[data-cm-addnote], .cm-toolbar button[data-cm-tool="link"] { padding: 0 12px }
+.cm-toolbar button svg { flex: none }
+.cm-toolbar button { display: inline-flex !important; align-items: center; justify-content: center }
+.cm-elabel.empty { opacity: 0 } .cm-elabel.empty:hover, .cm-elabel.empty.hot { opacity: 1 }
