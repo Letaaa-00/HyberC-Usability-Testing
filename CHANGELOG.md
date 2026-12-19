@@ -101,3 +101,6 @@ Initial desktop knowledge-capture prototype and GitHub Pages publication.
 
 ## 5.16
 - Cross-reference: cleaner cards and curved links; experts can add notes (attached to a card), connect any two cards with a label, rename or delete connections, and undo. Saved in the browser.
+
+## 5.17
+- Chat is now the Agent page: ask why code is the way it is, find things, catch up on business updates (COBOL examples, demo answers).

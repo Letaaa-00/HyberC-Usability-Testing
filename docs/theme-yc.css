@@ -1220,3 +1220,15 @@ input[type=checkbox], input[type=radio] { accent-color: var(--yc-ink) }
 .cm-toolbar button svg { flex: none }
 .cm-toolbar button { display: inline-flex !important; align-items: center; justify-content: center }
 .cm-elabel.empty { opacity: 0 } .cm-elabel.empty:hover, .cm-elabel.empty.hot { opacity: 1 }
+
+/* v5.17 Agent page */
+.chat-groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; max-width: 880px; margin: 26px auto 0; text-align: left }
+.chat-groups section { display: flex; flex-direction: column; gap: 8px }
+.chat-groups h2 { margin: 0 0 2px; font: 500 12px/1 'SF Mono', Menlo, monospace; letter-spacing: .09em; text-transform: uppercase; color: var(--yc-muted) }
+.chat-groups button { text-align: left; padding: 11px 13px; border-radius: 12px; border: 1px solid var(--yc-line); background: #fff; color: var(--yc-ink); font: 13.5px/1.35 var(--yc-font); cursor: pointer; transition: box-shadow .15s, transform .15s }
+.chat-groups button:hover { box-shadow: 0 6px 18px rgba(30,30,40,.08); transform: translateY(-1px) }
+.chat-message p { white-space: pre-wrap }
+.chat-src-note { font-size: 12.5px; color: var(--yc-muted); border: 1px solid var(--yc-line); border-radius: 999px; padding: 4px 10px }
+@media (max-width: 900px) { .chat-groups { grid-template-columns: 1fr } }
+.chat-app .chat-messages { max-height: none !important; overflow: visible !important }
+.chat-message p { line-height: 1.6 !important }
