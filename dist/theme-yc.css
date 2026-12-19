@@ -1147,3 +1147,19 @@ input[type=checkbox], input[type=radio] { accent-color: var(--yc-ink) }
 .cm-snip > span { color: #d4d4d4 }
 .cm-snip > span .t-kw { color: #7cb7ff } .cm-snip > span .t-var { color: #9cdcfe } .cm-snip > span .t-fn { color: #dcdcaa } .cm-snip > span .t-num { color: #b5cea8 }
 .cm-snip.plain { color: #d4d4d4 !important }
+
+/* v5.13 Cases list */
+.cl-page { position: absolute; left: 230px; top: 63px; right: 0; bottom: 0; overflow: auto; padding: 44px 56px 40px; background: #fff; font-family: var(--yc-font) }
+.cl-head h1 { margin: 0 0 6px; font-size: 40px; font-weight: 500; letter-spacing: -.02em; color: var(--yc-ink) }
+.cl-head p { margin: 0 0 26px; color: var(--yc-muted); font-size: 16px }
+.cl-search input { width: 100%; max-width: 520px; height: 44px; padding: 0 16px; border: 1px solid var(--yc-line); border-radius: 12px; background: var(--yc-fill); font: 15px var(--yc-font); margin-bottom: 22px }
+.cl-list { display: flex; flex-direction: column; gap: 10px; max-width: 880px }
+.cl-row { display: flex; align-items: center; gap: 18px; padding: 18px 20px; border: 1px solid var(--yc-line); border-radius: 14px; background: #fff; text-align: left; font-family: var(--yc-font); width: 100% }
+.cl-row:not(.open) { opacity: .55 }
+.cl-row.open { cursor: pointer; transition: box-shadow .18s, transform .18s } .cl-row.open:hover { box-shadow: 0 8px 24px rgba(30,30,40,.08); transform: translateY(-1px) }
+.cl-key { font: 500 12.5px Menlo, monospace; color: #6b6b70; background: var(--yc-fill); border-radius: 8px; padding: 6px 9px; min-width: 66px; text-align: center }
+.cl-body { flex: 1; display: flex; flex-direction: column; gap: 4px }
+.cl-body strong { font-size: 17px; font-weight: 500; color: var(--yc-ink) } .cl-body small { font-size: 14px; color: var(--yc-muted) }
+.cl-tags { display: flex; gap: 6px; margin-top: 4px } .cl-tags i { font: 500 11px Menlo, monospace; font-style: normal; letter-spacing: .05em; color: #6b6b70; border: 1px solid var(--yc-line); border-radius: 6px; padding: 3px 7px }
+.cl-go { color: var(--yc-accent); font-size: 14px; font-weight: 500 }
+.cl-empty { color: var(--yc-muted) }

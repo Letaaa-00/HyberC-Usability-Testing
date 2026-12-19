@@ -89,3 +89,6 @@ Initial desktop knowledge-capture prototype and GitHub Pages publication.
 
 ## 5.12
 - My Map cases now open a case page for the code: **Overview** (ticket, rule, touches, keep/avoid, annotated lines beside read-only code) and **Cross-reference** (draggable canvas linking PAYB210, PAYREC, PAYB300, the error file, the bank rule, the nightly job and the test run).
+
+## 5.13
+- Removed the round My Map page. "Cases" is now a ticket list; opening a ticket goes straight to Overview + Cross-reference.
