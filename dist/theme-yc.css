@@ -736,3 +736,41 @@ input[type=checkbox], input[type=radio] { accent-color: var(--yc-ink) }
 .skill-card { border: 1px solid var(--yc-line) !important; border-radius: 16px !important; background: #fff !important; box-shadow: none !important; text-align: left }
 .skill-card:hover { border-color: #dcdcd9 !important; box-shadow: 0 4px 16px rgba(0,0,0,.05) !important }
 .nb-review-table .nb-row.nb-table-head { display: none !important }
+
+/* ---------- Choose applications: compact card like the reference (v5.4) ---------- */
+.apps-window {
+  width: 560px !important; max-width: calc(100vw - 32px) !important;
+  height: auto !important; max-height: min(760px, calc(100vh - 90px)) !important;
+  border-radius: 20px !important; display: flex !important; flex-direction: column;
+}
+.apps-window .window-titlebar { height: 38px !important; min-height: 0 !important }
+.apps-window .apps-content { padding: 18px 22px 4px !important; overflow: auto; flex: 1 1 auto; min-height: 0 }
+.apps-window .apps-heading { margin: 0 0 12px !important; gap: 12px !important }
+.apps-window .apps-heading h1 { font-size: 19px !important; line-height: 1.25 !important }
+.apps-window .search { height: 30px !important; font-size: 12.5px !important; max-width: 190px }
+.apps-window .capture-permissions { padding: 12px 14px !important; margin: 0 0 10px !important; border-radius: 12px !important }
+.apps-window .capture-permissions h2 { font-size: 13px !important; margin: 0 !important }
+.apps-window .capture-permissions .permission-toggles { margin: 8px 0 0 !important }
+.apps-window .capture-permissions label { height: 26px; font-size: 12.5px !important; padding: 0 10px }
+.apps-window .filterbar { margin: 6px 0 2px !important }
+.apps-window .filterbar .tabs > button { height: 24px !important; font-size: 12.5px !important; padding: 0 10px !important }
+.apps-window .selection-controls .text-button { font-size: 12.5px }
+.apps-window .access-item { padding: 12px 0 !important }
+.apps-window .access-row { gap: 12px }
+.apps-window .access-row .software-icon { width: 32px; height: 32px; border-radius: 8px }
+.apps-window .access-row .software-info h3 { font-size: 14.5px; margin-bottom: 1px }
+.apps-window .access-row .software-info p { font-size: 12.5px }
+.apps-window .segmented { padding: 2px; border-radius: 9px }
+.apps-window .segmented button { height: 26px; padding: 0 10px; font-size: 12.5px; border-radius: 7px }
+.apps-window .skip-panel { margin: 10px 0 0 44px; padding: 10px 12px 12px; border-radius: 12px }
+.apps-window .skip-panel p { font-size: 12.5px; margin-bottom: 8px }
+.apps-window .skip-chip { height: 26px; padding: 0 10px; font-size: 12px; border-radius: 13px }
+.apps-window .window-footer { padding: 10px 18px !important; min-height: 0 !important }
+.apps-window .window-footer .button { min-height: 30px; padding: 5px 12px; font-size: 13px }
+/* real logos */
+.access-row .software-icon.has-art.logo { background: #fff; border: 1px solid var(--yc-line); padding: 6px; box-sizing: border-box; box-shadow: 0 1px 2px rgba(0,0,0,.04) }
+.access-row .software-icon.has-art.logo img { object-fit: contain }
+.shortcut-icon.has-logo { background: #fff !important; padding: 10px; box-sizing: border-box; display: grid; place-items: center }
+.shortcut-icon.has-logo img { width: 100%; height: 100%; object-fit: contain }
+.apps-window .access-row .software-icon.has-art.logo { padding: 5px }
+.apps-window .access-row .software-icon.has-art.logo.png { padding: 0 } .access-row .software-icon.has-art.logo.png img { transform: scale(1.25) }
