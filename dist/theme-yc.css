@@ -1235,3 +1235,25 @@ input[type=checkbox], input[type=radio] { accent-color: var(--yc-ink) }
 
 /* v5.18 Step change: the window itself must not replay its pop-in on every step (caused a flash at 01→02) */
 .modal-layer .window.ob-enter:is(.ob-fwd, .ob-back) { animation: none !important }
+
+/* v5.19 Sidebar sections, Calendar and Documents */
+.workspace-rail .rail-sep { height: 1px; background: var(--yc-line); margin: 10px 8px }
+.workspace-rail .rail-label { padding: 14px 10px 4px; font: 400 13px/1 var(--yc-font); color: var(--yc-muted) }
+.workspace-rail .rail-tk i { width: 18px; height: 18px; border-radius: 6px; flex: none }
+.workspace-rail .rail-tk small { font-size: 14px !important; overflow: hidden; text-overflow: ellipsis }
+.workspace-rail > button.rail-tk { height: 34px; min-height: 34px }
+.workspace-rail .rail-downloads { margin-top: auto !important }
+.sh-page .cl-list { max-width: 880px }
+.sh-cal { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; max-width: 1100px }
+.sh-day { min-height: 340px; padding: 12px; border-radius: 16px; background: var(--yc-fill); display: flex; flex-direction: column; gap: 8px }
+.sh-day.today { background: #eef3ff; box-shadow: inset 0 0 0 1px #cfdcff }
+.sh-dh { display: flex; justify-content: space-between; align-items: baseline; padding: 2px 4px 8px; color: var(--yc-muted); font-size: 13px }
+.sh-dh b { font-size: 22px; font-weight: 500; color: var(--yc-ink) }
+.sh-ev { padding: 10px 12px; border-radius: 12px; background: #fff; border: 1px solid var(--yc-line); font-size: 14px; color: var(--yc-ink); line-height: 1.35 }
+.sh-ev small { display: block; font-size: 12px; color: var(--yc-muted); margin-bottom: 2px }
+.sh-ev.k-a { box-shadow: inset 3px 0 0 #8ab4f8 } .sh-ev.k-b { box-shadow: inset 3px 0 0 #a9a6f0 } .sh-ev.k-c { box-shadow: inset 3px 0 0 #9fe0d0 }
+.sh-doc { display: flex; align-items: center; gap: 16px; padding: 16px 18px; border: 1px solid var(--yc-line); border-radius: 16px; background: #fff }
+.sh-doc b { font-size: 16px; font-weight: 500 } .sh-doc p { margin: 3px 0 0; font-size: 14px; color: var(--yc-muted) }
+.sh-doc em { margin-left: auto; font-style: normal; font-size: 13px; color: var(--yc-muted) }
+.sh-di { width: 38px; height: 38px; border-radius: 11px; background: var(--yc-fill); display: grid; place-items: center }
+.sh-di .icon { width: 18px; height: 18px }

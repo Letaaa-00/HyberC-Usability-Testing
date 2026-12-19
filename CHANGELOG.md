@@ -104,3 +104,6 @@ Initial desktop knowledge-capture prototype and GitHub Pages publication.
 
 ## 5.17
 - Chat is now the Agent page: ask why code is the way it is, find things, catch up on business updates (COBOL examples, demo answers).
+
+## 5.19
+- Sidebar reorganised: Home (the Tickets board) and Agent, then Calendar, Documents and Knowledge Library, then My Tickets. Added simple Calendar and Documents pages (demo data).
