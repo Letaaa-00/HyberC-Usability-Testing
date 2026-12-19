@@ -107,3 +107,6 @@ Initial desktop knowledge-capture prototype and GitHub Pages publication.
 
 ## 5.19
 - Sidebar reorganised: Home (the Tickets board) and Agent, then Calendar, Documents and Knowledge Library, then My Tickets. Added simple Calendar and Documents pages (demo data).
+
+## 5.20
+- Removed the "Knowledge Capture" title pill from the window title bar.

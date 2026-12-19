@@ -1257,3 +1257,6 @@ input[type=checkbox], input[type=radio] { accent-color: var(--yc-ink) }
 .sh-doc em { margin-left: auto; font-style: normal; font-size: 13px; color: var(--yc-muted) }
 .sh-di { width: 38px; height: 38px; border-radius: 11px; background: var(--yc-fill); display: grid; place-items: center }
 .sh-di .icon { width: 18px; height: 18px }
+
+/* v5.20 Remove the "Knowledge Capture" title pill from the window title bar */
+.mac-titlebar > strong, .chat-window-title > strong { display: none !important }
