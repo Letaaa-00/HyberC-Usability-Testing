@@ -110,3 +110,6 @@ Initial desktop knowledge-capture prototype and GitHub Pages publication.
 
 ## 5.20
 - Removed the "Knowledge Capture" title pill from the window title bar.
+
+## 5.21
+- Agent replies now appear word by word with a soft fade instead of all at once.
